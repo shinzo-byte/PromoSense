@@ -1,0 +1,83 @@
+# Python environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter and editor state
+.ipynb_checkpoints/
+.jupyter/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Secrets and local environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+.kaggle/
+
+# Source data is downloaded reproducibly and is not redistributed here
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/features/*
+!data/features/.gitkeep
+data/sample/*
+!data/sample/.gitkeep
+*.zip
+*.tar
+*.tar.gz
+
+# Local databases, vector stores, and experiment artifacts
+*.db
+*.sqlite
+*.sqlite3
+mlruns/
+chroma_db/
+faiss_index/
+rag/embeddings/*
+!rag/embeddings/.gitkeep
+
+# Trained models and large binary deliverables
+models/*
+!models/.gitkeep
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pbix
+
+# Frontend and build output
+node_modules/
+frontend/dist/
+dist/
+build/
+coverage/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+.cache/
+data/.kagglehub-cache/
+data/complete-journey-*/
+
+# Local MySQL and Docker volumes
+mysql_data/
+vector_data/

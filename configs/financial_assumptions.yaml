@@ -1,0 +1,19 @@
+# Planned for Phase 15 promotion simulations.
+# Null values are deliberate: the source dataset must not be presented as if it
+# contains product cost, margin, or campaign-expense data that has not been
+# verified. Future simulations must replace these values and cite their source.
+status: planned
+target_phase: 15
+currency: null
+
+assumptions:
+  product_unit_cost: null
+  gross_margin_rate: null
+  campaign_fixed_cost: null
+  campaign_variable_cost_per_contact: null
+  coupon_fulfilment_cost: null
+
+required_documentation:
+  label_outputs_as_simulations: true
+  show_assumptions_to_user: true
+  run_sensitivity_analysis: true

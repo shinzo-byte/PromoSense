@@ -1,0 +1,5 @@
+# Docker services are intentionally not implemented in Phase 1.
+# Phase 23 will add verified MySQL, backend, frontend, and vector-store services.
+# Keeping an empty services mapping makes this a valid Compose scaffold without
+# claiming that deployment already works.
+services: {}

@@ -1,0 +1,24 @@
+project:
+  name: PromoSense
+  phase: 1
+  random_seed: 42
+
+dataset:
+  provider: kaggle
+  identifier: frtgnn/dunnhumby-the-complete-journey
+  source_url: https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey
+  raw_directory: data/raw
+  processed_directory: data/processed
+  features_directory: data/features
+  preserve_raw_files: true
+
+profiling:
+  chunk_size_rows: 500000
+  safe_sample_rows: 3
+  checksum_algorithm: sha256
+
+outputs:
+  inventory_csv: reports/dataset_inventory.csv
+  dictionary_csv: reports/data_dictionary.csv
+  inventory_markdown: docs/dataset_inventory.md
+  dictionary_markdown: docs/data_dictionary.md

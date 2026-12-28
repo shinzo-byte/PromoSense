@@ -1,0 +1,11 @@
+# Planned for Release V2 / Phase 11. No model has been trained in Phase 1.
+status: planned
+target_phase: 11
+random_seed: 42
+
+training:
+  chronological_split: true
+  prevent_target_leakage: true
+  save_preprocessing_pipeline: true
+
+models: {}
