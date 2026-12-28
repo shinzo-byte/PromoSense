@@ -2,7 +2,7 @@
 
 Last updated on 2026-12-28.
 
-**Phase 1 — Project and Dataset Understanding** is implemented and locally verified. Phase 2 begins when the project owner says **“next phase.”**
+**Phase 1 — Project and Dataset Understanding** is implemented, verified locally, and published on GitHub. Phase 2 begins when the project owner says **“next phase.”**
 
 ## Executive status
 
@@ -18,8 +18,8 @@ Last updated on 2026-12-28.
 | ER diagram and relationship audit | Complete | Logical Mermaid ERD and nine domain-coverage checks |
 | Phase 1 notebook | Complete | 28 cells, 9 executable code cells, all executed without stored errors |
 | Automated tests | Complete locally | 10 tests passed and the artifact validator passed |
-| Git commit | Local Phase 1 snapshot | Run `git log -1 --oneline` to identify the current local commit |
-| GitHub push and remote verification | Awaiting authorization | The connected GitHub app verified the owner but has no repository-creation action. GitHub CLI requires sign-in to publish this commit. |
+| Git commit | Complete | Phase 1 snapshot `c5e86b801646c7a4a442b8d0eab145051501b11d` |
+| GitHub push and remote verification | Complete | Public `main` matches the published local Git commit. The README, notebook, schema, reports, and test workflow were checked against their local Git objects. |
 
 ## Environment audit
 
@@ -74,11 +74,11 @@ Phase 1 Python dependencies were installed in the isolated `.venv` directory. Th
 - [x] Create learning notes and 22 Phase 1 interview questions with answers.
 - [x] Keep Phase 2 implementation out of scope.
 
-### Pending in this phase
+### Publication
 
-- [ ] Create the public GitHub repository using the authenticated `shinzo-byte` account.
-- [ ] Push `main` without force.
-- [ ] Verify README, notebook, reports, and workflow on GitHub.
+- [x] Create the public GitHub repository using the authenticated `shinzo-byte` account.
+- [x] Commit the verified Phase 1 snapshot and push `main` without force.
+- [x] Verify the README, notebook, reports, schema, and workflow on GitHub.
 
 ### Blocked or unavailable external tools
 
@@ -283,12 +283,12 @@ See [docs/phase_1_interview_qa.md](docs/phase_1_interview_qa.md) for 22 detailed
 
 ## GitHub commit status
 
-- Intended repository: <https://github.com/shinzo-byte/PromoSense>
-- Local branch: `main`
-- Local snapshot: `git log -1 --oneline`
-- Push and remote verification: awaiting authorization
+- [Public repository](https://github.com/shinzo-byte/PromoSense)
+- Default branch `main`, tracked locally as `origin/main`.
+- [Published Phase 1 snapshot](https://github.com/shinzo-byte/PromoSense/commit/c5e86b801646c7a4a442b8d0eab145051501b11d)
+- [GitHub Actions workflow](https://github.com/shinzo-byte/PromoSense/actions/workflows/tests.yml)
 
-This section will be updated only after each operation actually succeeds.
+The clean local export passed 10 tests and the artifact validator without the raw dataset. The inventory, dictionary, and relationship CSVs also reproduced byte for byte from the complete dataset.
 
 ## Next phase
 
