@@ -1,6 +1,6 @@
 import React, {useEffect, useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {BrowserRouter, NavLink, Route, Routes} from 'react-router-dom';
+import {BrowserRouter, HashRouter, NavLink, Route, Routes} from 'react-router-dom';
 import {Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis} from 'recharts';
 import {api, errorMessage, loadReport, staticMode} from './services/api';
 import './style.css';
@@ -168,7 +168,7 @@ function Assistant(){
 }
 
 function Layout() {
-  return <div className="shell"><aside><a className="brand" href="/"><span>PS</span><div>PromoSense<small>Retail intelligence</small></div></a><nav aria-label="Analytics navigation">
+  return <div className="shell"><aside><NavLink className="brand" to="/"><span>PS</span><div>PromoSense<small>Retail intelligence</small></div></NavLink><nav aria-label="Analytics navigation">
     {routes.map(([href,label])=><NavLink end={href==='/'} to={href} key={href}>{label}</NavLink>)}
   </nav><footer>Complete Journey dataset</footer></aside>
   <main><Routes>
@@ -187,4 +187,5 @@ function Layout() {
   </Routes></main></div>;
 }
 
-createRoot(document.getElementById('root')).render(<BrowserRouter><Layout/></BrowserRouter>);
+const Router = staticMode ? HashRouter : BrowserRouter;
+createRoot(document.getElementById('root')).render(<Router><Layout/></Router>);
