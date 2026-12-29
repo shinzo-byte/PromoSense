@@ -1,0 +1,1015 @@
+{
+  "cases": [
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q01",
+      "output_columns": [
+        "recorded_sales",
+        "baskets",
+        "households"
+      ],
+      "preview": [
+        [
+          "8057463.08",
+          276484,
+          2500
+        ]
+      ],
+      "question": "What are total recorded sales, baskets and shoppers?",
+      "rows_returned": 1,
+      "seconds": 1.041
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q02",
+      "output_columns": [
+        "week_no",
+        "line_count"
+      ],
+      "preview": [
+        [
+          1,
+          1881
+        ],
+        [
+          2,
+          3675
+        ],
+        [
+          3,
+          4803
+        ]
+      ],
+      "question": "How many lines were observed per week?",
+      "rows_returned": 102,
+      "seconds": 4.713
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q03",
+      "output_columns": [
+        "week_no",
+        "recorded_sales"
+      ],
+      "preview": [
+        [
+          92,
+          "113192.87"
+        ],
+        [
+          99,
+          "101363.92"
+        ],
+        [
+          98,
+          "98949.62"
+        ]
+      ],
+      "question": "Which weeks had the highest recorded sales?",
+      "rows_returned": 10,
+      "seconds": 4.67
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q04",
+      "output_columns": [
+        "week_no",
+        "average_order_value"
+      ],
+      "preview": [
+        [
+          1,
+          "36.70"
+        ],
+        [
+          2,
+          "33.40"
+        ],
+        [
+          3,
+          "28.00"
+        ]
+      ],
+      "question": "How did average basket value vary by week?",
+      "rows_returned": 102,
+      "seconds": 5.589
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q05",
+      "output_columns": [
+        "category",
+        "recorded_sales"
+      ],
+      "preview": [
+        [
+          "COUPON/MISC ITEMS",
+          "639878.56"
+        ],
+        [
+          "SOFT DRINKS",
+          "327647.30"
+        ],
+        [
+          "BEEF",
+          "312103.22"
+        ]
+      ],
+      "question": "Which categories contributed most to sales?",
+      "rows_returned": 10,
+      "seconds": 7.74
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q06",
+      "output_columns": [
+        "store_id",
+        "recorded_sales"
+      ],
+      "preview": [
+        [
+          367,
+          "267614.34"
+        ],
+        [
+          406,
+          "216781.77"
+        ],
+        [
+          361,
+          "144698.85"
+        ]
+      ],
+      "question": "Which stores crossed 100,000 in recorded sales?",
+      "rows_returned": 21,
+      "seconds": 4.596
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q07",
+      "output_columns": [
+        "department"
+      ],
+      "preview": [
+        [
+          "AUTOMOTIVE"
+        ],
+        [
+          "CHARITABLE CONT"
+        ],
+        [
+          "CHEF SHOPPE"
+        ]
+      ],
+      "question": "Which departments appear in the product catalog?",
+      "rows_returned": 43,
+      "seconds": 0.026
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q08",
+      "output_columns": [
+        "week_no",
+        "recorded_sales",
+        "growth"
+      ],
+      "preview": [
+        [
+          1,
+          "5211.16",
+          null
+        ],
+        [
+          2,
+          "10821.35",
+          "1.076572"
+        ],
+        [
+          3,
+          "13498.20",
+          "0.247367"
+        ]
+      ],
+      "question": "What was week-over-week sales growth?",
+      "rows_returned": 102,
+      "seconds": 3.932
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q09",
+      "output_columns": [
+        "week_no",
+        "moving_average",
+        "cumulative_sales"
+      ],
+      "preview": [
+        [
+          1,
+          "5211.160000",
+          "5211.16"
+        ],
+        [
+          2,
+          "8016.255000",
+          "16032.51"
+        ],
+        [
+          3,
+          "9843.570000",
+          "29530.71"
+        ]
+      ],
+      "question": "What is the four-week average and cumulative recorded sales?",
+      "rows_returned": 102,
+      "seconds": 4.371
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q10",
+      "output_columns": [
+        "category",
+        "week_no",
+        "recorded_sales",
+        "position"
+      ],
+      "preview": [
+        [
+          "COUPON/MISC ITEMS",
+          102,
+          "6061.31",
+          1
+        ],
+        [
+          "SOFT DRINKS",
+          102,
+          "3204.11",
+          2
+        ],
+        [
+          "BEEF",
+          102,
+          "2242.04",
+          3
+        ]
+      ],
+      "question": "Which categories ranked highest within the latest week?",
+      "rows_returned": 5,
+      "seconds": 12.401
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q11",
+      "output_columns": [
+        "campaign",
+        "days"
+      ],
+      "preview": [
+        [
+          15,
+          162
+        ],
+        [
+          20,
+          71
+        ],
+        [
+          14,
+          66
+        ]
+      ],
+      "question": "How do inclusive campaign durations differ?",
+      "rows_returned": 30,
+      "seconds": 0.006
+    },
+    {
+      "file": "05_sales_analysis.sql",
+      "id": "Q12",
+      "output_columns": [
+        "checkout_hour",
+        "recorded_sales"
+      ],
+      "preview": [
+        [
+          0,
+          "48879.16"
+        ],
+        [
+          1,
+          "23202.82"
+        ],
+        [
+          2,
+          "14917.69"
+        ]
+      ],
+      "question": "What are the sales by checkout hour?",
+      "rows_returned": 24,
+      "seconds": 0.893
+    },
+    {
+      "file": "06_customer_analysis.sql",
+      "id": "Q13",
+      "output_columns": [
+        "households",
+        "with_demographics"
+      ],
+      "preview": [
+        [
+          2500,
+          801
+        ]
+      ],
+      "question": "How many households have a demographic match?",
+      "rows_returned": 1,
+      "seconds": 0.004
+    },
+    {
+      "file": "06_customer_analysis.sql",
+      "id": "Q14",
+      "output_columns": [
+        "band",
+        "households"
+      ],
+      "preview": [
+        [
+          "10+",
+          2402
+        ],
+        [
+          "2\u20139",
+          95
+        ],
+        [
+          "one",
+          3
+        ]
+      ],
+      "question": "How many household baskets fall into purchase-frequency bands?",
+      "rows_returned": 3,
+      "seconds": 2.899
+    },
+    {
+      "file": "06_customer_analysis.sql",
+      "id": "Q15",
+      "output_columns": [
+        "tile",
+        "households",
+        "mean_spending"
+      ],
+      "preview": [
+        [
+          1,
+          625,
+          "490.897776"
+        ],
+        [
+          2,
+          625,
+          "1527.827104"
+        ],
+        [
+          3,
+          625,
+          "3080.216128"
+        ]
+      ],
+      "question": "How much sales activity belongs to each spending quartile?",
+      "rows_returned": 4,
+      "seconds": 2.131
+    },
+    {
+      "file": "06_customer_analysis.sql",
+      "id": "Q16",
+      "output_columns": [
+        "cohort",
+        "observed_household_weeks",
+        "active_in_week_four"
+      ],
+      "preview": [
+        [
+          1,
+          4791,
+          43
+        ],
+        [
+          2,
+          7166,
+          74
+        ],
+        [
+          3,
+          5844,
+          54
+        ]
+      ],
+      "question": "What are median-range cohort repeat patterns at four weeks?",
+      "rows_returned": 27,
+      "seconds": 0.664
+    },
+    {
+      "file": "06_customer_analysis.sql",
+      "id": "Q17",
+      "output_columns": [
+        "mean_gap_days"
+      ],
+      "preview": [
+        [
+          "6.9439"
+        ]
+      ],
+      "question": "What is the average gap between distinct household shopping days?",
+      "rows_returned": 1,
+      "seconds": 0.341
+    },
+    {
+      "file": "06_customer_analysis.sql",
+      "id": "Q18",
+      "output_columns": [
+        "age_desc",
+        "recorded_sales"
+      ],
+      "preview": [
+        [
+          "45-54",
+          "1657467.05"
+        ],
+        [
+          "35-44",
+          "1242146.79"
+        ],
+        [
+          "25-34",
+          "777936.25"
+        ]
+      ],
+      "question": "Which age bands account for the largest recorded sales in the covered subset?",
+      "rows_returned": 6,
+      "seconds": 1.521
+    },
+    {
+      "file": "06_customer_analysis.sql",
+      "id": "Q19",
+      "output_columns": [
+        "study_period",
+        "largest_basket"
+      ],
+      "preview": [
+        [
+          "weeks 1\u201352",
+          "961.49"
+        ],
+        [
+          "weeks 53+",
+          "681.58"
+        ]
+      ],
+      "question": "What is the highest basket-value band by year-like study window?",
+      "rows_returned": 2,
+      "seconds": 2.248
+    },
+    {
+      "file": "06_customer_analysis.sql",
+      "id": "Q20",
+      "output_columns": [
+        "repeat_household_share"
+      ],
+      "preview": [
+        [
+          "0.9988"
+        ]
+      ],
+      "question": "What share of households made repeat basket visits?",
+      "rows_returned": 1,
+      "seconds": 2.225
+    },
+    {
+      "file": "07_promotion_analysis.sql",
+      "id": "Q21",
+      "output_columns": [
+        "campaign",
+        "description",
+        "redemption_events"
+      ],
+      "preview": [
+        [
+          18,
+          "TypeA",
+          653
+        ],
+        [
+          13,
+          "TypeA",
+          629
+        ],
+        [
+          8,
+          "TypeA",
+          372
+        ]
+      ],
+      "question": "Which campaigns had the most recorded redemption events?",
+      "rows_returned": 10,
+      "seconds": 0.102
+    },
+    {
+      "file": "07_promotion_analysis.sql",
+      "id": "Q22",
+      "output_columns": [
+        "description",
+        "assignments",
+        "events"
+      ],
+      "preview": [
+        [
+          "TypeB",
+          "2655",
+          "454"
+        ],
+        [
+          "TypeC",
+          "574",
+          "73"
+        ],
+        [
+          "TypeA",
+          "3979",
+          "1791"
+        ]
+      ],
+      "question": "How do assignment volumes vary by campaign type?",
+      "rows_returned": 3,
+      "seconds": 0.001
+    },
+    {
+      "file": "07_promotion_analysis.sql",
+      "id": "Q23",
+      "output_columns": [
+        "discounted_sales_share"
+      ],
+      "preview": [
+        [
+          "0.509956"
+        ]
+      ],
+      "question": "What share of recorded sales came from discounted lines?",
+      "rows_returned": 1,
+      "seconds": 3.395
+    },
+    {
+      "file": "07_promotion_analysis.sql",
+      "id": "Q24",
+      "output_columns": [
+        "recorded_sales",
+        "estimated_customer_paid"
+      ],
+      "preview": [
+        [
+          "8057463.08",
+          "8014851.54"
+        ]
+      ],
+      "question": "How does retailer sales differ from estimated customer paid?",
+      "rows_returned": 1,
+      "seconds": 3.594
+    },
+    {
+      "file": "07_promotion_analysis.sql",
+      "id": "Q25",
+      "output_columns": [
+        "campaign",
+        "max_eligible_products",
+        "mean_eligible_products"
+      ],
+      "preview": [
+        [
+          1,
+          161,
+          "34.8182"
+        ],
+        [
+          2,
+          56,
+          "18.8125"
+        ],
+        [
+          3,
+          96,
+          "21.7647"
+        ]
+      ],
+      "question": "How many product mappings can each campaign coupon cover?",
+      "rows_returned": 30,
+      "seconds": 0.039
+    },
+    {
+      "file": "07_promotion_analysis.sql",
+      "id": "Q26",
+      "output_columns": [
+        "campaign",
+        "description",
+        "duration"
+      ],
+      "preview": [
+        [
+          8,
+          "TypeA",
+          49
+        ],
+        [
+          11,
+          "TypeB",
+          47
+        ],
+        [
+          15,
+          "TypeC",
+          162
+        ]
+      ],
+      "question": "Which campaigns ran for longer than their type average?",
+      "rows_returned": 8,
+      "seconds": 0.001
+    },
+    {
+      "file": "07_promotion_analysis.sql",
+      "id": "Q27",
+      "output_columns": [
+        "day",
+        "redemption_events"
+      ],
+      "preview": [
+        [
+          593,
+          47
+        ],
+        [
+          516,
+          39
+        ],
+        [
+          515,
+          38
+        ]
+      ],
+      "question": "When did recorded coupon redemptions peak?",
+      "rows_returned": 10,
+      "seconds": 0.003
+    },
+    {
+      "file": "07_promotion_analysis.sql",
+      "id": "Q28",
+      "output_columns": [
+        "campaign",
+        "description"
+      ],
+      "preview": [],
+      "question": "Which source campaigns have no recorded redemption events?",
+      "rows_returned": 0,
+      "seconds": 0.001
+    },
+    {
+      "file": "07_promotion_analysis.sql",
+      "id": "Q29",
+      "output_columns": [
+        "line_count",
+        "naive_join_rows"
+      ],
+      "preview": [
+        [
+          2291916,
+          "14025241"
+        ]
+      ],
+      "question": "How many assignments would a household-only join attach per transaction line?",
+      "rows_returned": 1,
+      "seconds": 0.295
+    },
+    {
+      "file": "08_stockpiling_analysis.sql",
+      "id": "Q30",
+      "output_columns": [
+        "has_discount",
+        "completed_gaps",
+        "avg_next_gap"
+      ],
+      "preview": [
+        [
+          1,
+          196446,
+          "6.8972"
+        ],
+        [
+          0,
+          26587,
+          "7.2886"
+        ]
+      ],
+      "question": "How long are next recorded visits after discounted versus other shopping days?",
+      "rows_returned": 2,
+      "seconds": 2.517
+    },
+    {
+      "file": "08_stockpiling_analysis.sql",
+      "id": "Q31",
+      "output_columns": [
+        "observed_lines"
+      ],
+      "preview": [
+        [
+          23720
+        ]
+      ],
+      "question": "How many discounted positive-quantity lines exceed 12 raw units?",
+      "rows_returned": 1,
+      "seconds": 0.381
+    },
+    {
+      "file": "08_stockpiling_analysis.sql",
+      "id": "Q32",
+      "output_columns": [
+        "commodity_desc",
+        "mean_raw_quantity",
+        "line_count"
+      ],
+      "preview": [
+        [
+          "SOFT DRINKS",
+          "1.4477",
+          76317
+        ],
+        [
+          "BAKED BREAD/BUNS/ROLLS",
+          "1.2114",
+          60499
+        ],
+        [
+          "CHEESE",
+          "1.3102",
+          59977
+        ]
+      ],
+      "question": "How does quantity on discounted lines vary by category?",
+      "rows_returned": 15,
+      "seconds": 2.169
+    },
+    {
+      "file": "08_stockpiling_analysis.sql",
+      "id": "Q33",
+      "output_columns": [
+        "has_discount",
+        "avg_lines",
+        "max_lines"
+      ],
+      "preview": [
+        [
+          1,
+          "10.8184",
+          168
+        ],
+        [
+          0,
+          "2.1182",
+          27
+        ]
+      ],
+      "question": "What is the distribution of basket sizes by observed discount flag?",
+      "rows_returned": 2,
+      "seconds": 2.111
+    },
+    {
+      "file": "09_cannibalization_analysis.sql",
+      "id": "Q34",
+      "output_columns": [
+        "commodity_desc",
+        "manufacturer",
+        "products"
+      ],
+      "preview": [
+        [
+          "GREETING CARDS/WRAP/PARTY SPLY",
+          1407,
+          1210
+        ],
+        [
+          "GREETING CARDS/WRAP/PARTY SPLY",
+          5143,
+          771
+        ],
+        [
+          "BAG SNACKS",
+          544,
+          724
+        ]
+      ],
+      "question": "Which manufacturer codes have the most products in a category?",
+      "rows_returned": 10,
+      "seconds": 0.046
+    },
+    {
+      "file": "09_cannibalization_analysis.sql",
+      "id": "Q35",
+      "output_columns": [
+        "manufacturer",
+        "product_id",
+        "revenue",
+        "rank_no"
+      ],
+      "preview": [
+        [
+          2,
+          1082185,
+          "29482.00",
+          1
+        ],
+        [
+          69,
+          6534178,
+          "503867.11",
+          1
+        ],
+        [
+          103,
+          8090521,
+          "11633.98",
+          1
+        ]
+      ],
+      "question": "Which products lead within each of the ten largest manufacturers?",
+      "rows_returned": 10,
+      "seconds": 5.189
+    },
+    {
+      "file": "09_cannibalization_analysis.sql",
+      "id": "Q36",
+      "output_columns": [
+        "manufacturer",
+        "sales",
+        "sales_rank"
+      ],
+      "preview": [
+        [
+          69,
+          "2178431.70",
+          1
+        ],
+        [
+          2,
+          "346816.96",
+          2
+        ],
+        [
+          764,
+          "165212.31",
+          3
+        ]
+      ],
+      "question": "Which top manufacturer sales ranks have ties?",
+      "rows_returned": 10,
+      "seconds": 2.995
+    },
+    {
+      "file": "09_cannibalization_analysis.sql",
+      "id": "Q37",
+      "output_columns": [
+        "candidate_pairs"
+      ],
+      "preview": [
+        [
+          143
+        ]
+      ],
+      "question": "Which product pairs from the same manufacturer and category exist among the first 100 catalog products?",
+      "rows_returned": 1,
+      "seconds": 0.001
+    },
+    {
+      "file": "09_cannibalization_analysis.sql",
+      "id": "Q38",
+      "output_columns": [
+        "manufacturer",
+        "first_block",
+        "second_block",
+        "descriptive_growth"
+      ],
+      "preview": [
+        [
+          69,
+          "953968.32",
+          "1224463.38",
+          "0.283547"
+        ],
+        [
+          2,
+          "151398.99",
+          "195417.97",
+          "0.290748"
+        ],
+        [
+          764,
+          "73732.16",
+          "91480.15",
+          "0.240709"
+        ]
+      ],
+      "question": "How does portfolio growth differ across observed week blocks?",
+      "rows_returned": 10,
+      "seconds": 3.459
+    },
+    {
+      "file": "10_feature_engineering.sql",
+      "id": "Q39",
+      "output_columns": [
+        "week_no",
+        "recorded_sales",
+        "lag_1",
+        "lag_4"
+      ],
+      "preview": [
+        [
+          1,
+          "5211.16",
+          null,
+          null
+        ],
+        [
+          2,
+          "10821.35",
+          "5211.16",
+          null
+        ],
+        [
+          3,
+          "13498.20",
+          "10821.35",
+          null
+        ]
+      ],
+      "question": "What lagged sales features are available for weekly forecasting?",
+      "rows_returned": 102,
+      "seconds": 3.536
+    },
+    {
+      "file": "10_feature_engineering.sql",
+      "id": "Q40",
+      "output_columns": [
+        "department",
+        "distinct_manufacturer_codes"
+      ],
+      "preview": [
+        [
+          "DRUG GM",
+          1985
+        ],
+        [
+          "GROCERY",
+          1527
+        ],
+        [
+          "MEAT",
+          1033
+        ]
+      ],
+      "question": "What is the range of catalog manufacturer diversity by department?",
+      "rows_returned": 10,
+      "seconds": 0.055
+    },
+    {
+      "file": "10_feature_engineering.sql",
+      "id": "Q41",
+      "output_columns": [
+        "id",
+        "select_type",
+        "table",
+        "partitions",
+        "type",
+        "possible_keys",
+        "key",
+        "key_len",
+        "ref",
+        "rows",
+        "filtered",
+        "Extra"
+      ],
+      "preview": [
+        [
+          1,
+          "SIMPLE",
+          "fact_transaction",
+          null,
+          "range",
+          "ix_transaction_week_product",
+          "ix_transaction_week_product",
+          "2",
+          null,
+          227626,
+          100.0,
+          "Using index condition"
+        ]
+      ],
+      "question": "What index can support a bounded week-based query?",
+      "rows_returned": 1,
+      "seconds": 0.005
+    }
+  ],
+  "executed_cases": 41
+}

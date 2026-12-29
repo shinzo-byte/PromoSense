@@ -1,0 +1,14 @@
+{
+  "recorded_sales": "8057463.08",
+  "rows": {
+    "bridge_coupon_product": 119384,
+    "bridge_household_campaign": 7208,
+    "dim_campaign": 30,
+    "dim_product": 92353,
+    "fact_coupon_redemption": 2318,
+    "household_demographics": 801,
+    "stg_promotion_state": 36786524,
+    "stg_transaction": 2595732
+  },
+  "transaction_lines": 2595732
+}
