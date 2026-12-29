@@ -1,0 +1,20 @@
+{
+  "chi_square_descriptive_event_check": {
+    "event_independence_not_guaranteed": true,
+    "p": 3.454842741896437e-305,
+    "statistic": 1394.4041159529788
+  },
+  "households_with_both_event_types": 2136,
+  "interpretation": "Observational screening measures. Repeated purchase events, store mix, pricing selection, and overlapping campaigns limit inference.",
+  "mann_whitney_disjoint_household_groups": {
+    "discounted_only": 47,
+    "other_only": 109,
+    "p": 0.9445679503846139,
+    "u": 2580.0
+  },
+  "portfolio_pair_periods": {
+    "first": "weeks 25\u201350",
+    "second": "weeks 51\u201376"
+  },
+  "within_household_median_gap_delta_days": 2.5
+}

@@ -1,0 +1,4 @@
+segment,frequency,monetary,discount_dependency,avg_quantity,category_diversity,recency,average_basket_size,purchase_interval,coupon_line_share,product_loyalty,households,selected_model
+0,14,266.21,0.45348837,1.3962264,39,61,5.0789474,40.97381,0,0.054263566,289,kmeans_3
+1,192,6326.74,0.51272142,82.502973,167,2,11.084071,4.0116959,0.0082226439,0.02173913,661,kmeans_3
+2,64,1764.455,0.49869266,6.9363082,109,7,8.9089123,11.313636,0.0033472827,0.025257842,1550,kmeans_3

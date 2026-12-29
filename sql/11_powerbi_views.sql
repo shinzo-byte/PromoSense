@@ -1,10 +1,7 @@
 USE promosense;
 CREATE OR REPLACE VIEW v_weekly_sales AS
-SELECT week_no, COUNT(*) AS line_count, COUNT(DISTINCT basket_id) AS baskets,
-       SUM(quantity) AS quantity_raw, SUM(sales_value) AS recorded_sales,
-       SUM(CASE WHEN is_discounted THEN sales_value ELSE 0 END) AS discounted_sales,
-       SUM(sales_value + coupon_disc) AS estimated_customer_paid
-FROM fact_transaction GROUP BY week_no;
+SELECT week_no, line_count, baskets, quantity_raw, recorded_sales, discounted_sales,
+       estimated_customer_paid FROM agg_weekly_sales;
 
 CREATE OR REPLACE VIEW v_weekly_category_sales AS
 SELECT t.week_no, COALESCE(p.commodity_desc, 'Unknown') AS category,

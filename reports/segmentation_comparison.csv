@@ -1,0 +1,8 @@
+model,clusters,noise,silhouette,davies_bouldin
+kmeans_2,2,0,0.20229303,1.6962223
+kmeans_3,3,0,0.23728501,1.6995864
+kmeans_4,4,0,0.16133242,1.7083239
+kmeans_5,5,0,0.16756172,1.4128773
+kmeans_6,6,0,0.18062649,1.3106379
+hierarchical,4,0,0.28995357,1.3367079
+dbscan,1,493,,

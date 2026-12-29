@@ -1,0 +1,22 @@
+{
+  "average_basket_value": 29.1426,
+  "baskets": 276484,
+  "discounted_line_sales": 4108955.12,
+  "discounted_line_sales_share": 0.509956,
+  "eligible_item_avg_selling_price": 2.1384,
+  "eligible_item_quantity": 3462981,
+  "eligible_stockpiling_events": 597805,
+  "estimated_customer_paid": 8014851.54,
+  "fully_observed_campaign_windows": 76,
+  "households": 2500,
+  "lines_per_basket": 9.3884,
+  "manufacturer_switch_rate": 0.4472425584022314,
+  "mean_purchase_interval_days": 17.03025089634138,
+  "negative_estimated_paid_baskets": 26,
+  "observed_category_transitions": 1569589,
+  "quantity_raw": 260685622,
+  "recorded_sales": 8057463.08,
+  "regular_shelf_value": 9463373.73,
+  "repeat_household_share": 0.9988,
+  "transaction_lines": 2595732
+}

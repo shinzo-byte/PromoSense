@@ -100,6 +100,7 @@ def load(snapshot, *, include_causal=True, stage_only=False):
         return counts
     with engine.begin() as connection:
         sql_file(connection, "03_import_data.sql")
+        sql_file(connection, "13_materialize_weekly.sql")
         sql_file(connection, "11_powerbi_views.sql")
         rows = connection.exec_driver_sql("""
             SELECT COUNT(*) AS line_count, SUM(sales_value) AS recorded_sales

@@ -1,0 +1,7 @@
+{
+  "name": "PromoSense",
+  "dataColors": ["#137962", "#44659E", "#C48538", "#78568E", "#477C85", "#2F5347"],
+  "background": "#F4F8F6",
+  "foreground": "#17362D",
+  "tableAccent": "#137962"
+}
