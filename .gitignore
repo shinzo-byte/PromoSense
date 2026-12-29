@@ -54,6 +54,7 @@ rag/embeddings/*
 # Trained models and large binary deliverables
 models/*
 !models/.gitkeep
+!models/README.md
 *.pkl
 *.pickle
 *.joblib
@@ -66,6 +67,8 @@ models/*
 # Frontend and build output
 node_modules/
 frontend/dist/
+frontend/public/snapshot/
+.netlify/
 dist/
 build/
 coverage/

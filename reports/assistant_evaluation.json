@@ -1,0 +1,577 @@
+{
+  "cases": [
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How much retailer recorded sales does the dataset contain?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0579
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How many distinct baskets were observed?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.0032
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How many retail households were in the extract?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0032
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What is the average basket value?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.004
+    },
+    {
+      "hit": false,
+      "kind": "retrieval",
+      "precision_at_5": 0.0,
+      "question": "How long does the extract cover in relative weeks?",
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "retrieved": 2,
+      "seconds": 0.0032
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How much revenue comes from discounted lines?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.003
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How many transaction lines were recorded?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0031
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How do I calculate customer paid from the coupon discount?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.0033
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Is SALES_VALUE already net of retailer discounts?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0036
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What formula estimates regular shelf value?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.0032
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What is the correct discount sign convention?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.003
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Why are coupon-only lines aggregated at basket level?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.0031
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How is discounted line sales share defined?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0029
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How are recency frequency monetary value defined?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.003
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What does RF\u041c recency measure?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 3,
+      "seconds": 0.0037
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What is frequency in customer segmentation?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0027
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What does the silhouette score measure?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0026
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What does household campaign assignment prove?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.0027
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Can campaign assignment establish coupon exposure?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.0029
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How can we count household-level campaign redemption?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0033
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Can we use everyone who did not redeem as ineligible?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 4,
+      "seconds": 0.0035
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What unit is bootstrapped for promotion analysis?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0027
+    },
+    {
+      "hit": false,
+      "kind": "retrieval",
+      "precision_at_5": 0.0,
+      "question": "How do the before and after promotional windows work?",
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "retrieved": 5,
+      "seconds": 0.0027
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Why can't a statistical test alone establish causal campaign lift?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0028
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How is multiplicity handled for promotion testing?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.25,
+      "retrieved": 5,
+      "seconds": 0.0029
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Can this evidence support causal uplift modeling?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0035
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How many discounted purchases met the 1.5 stockpiling threshold?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.003
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How do discounted and non-discounted stockpiling shares compare?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.0028
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Why are censored repeat gaps a limitation?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 1,
+      "seconds": 0.0027
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Which customers' purchase events qualify for the stockpiling comparison?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.003
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What is the manufacturer switching share?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.003
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Why don't within-manufacturer switches prove cannibalization?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.0032
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "Can co-basket support prove a substitute product?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 5,
+      "seconds": 0.0032
+    },
+    {
+      "hit": false,
+      "kind": "retrieval",
+      "precision_at_5": 0.0,
+      "question": "Why are all promotion-state rows retained?",
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "retrieved": 5,
+      "seconds": 0.0027
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.4,
+      "question": "How was checkout time parsed?",
+      "recall_at_5": 0.6666666666666666,
+      "reciprocal_rank": 1.0,
+      "retrieved": 4,
+      "seconds": 0.0027
+    },
+    {
+      "hit": false,
+      "kind": "retrieval",
+      "precision_at_5": 0.0,
+      "question": "Why do the product IDs with zero quantity remain?",
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "retrieved": 5,
+      "seconds": 0.0029
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How was train-validation-test leakage prevented?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 1,
+      "seconds": 0.0036
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "What happens to labels observed after the validation boundary?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": 5,
+      "seconds": 0.0028
+    },
+    {
+      "hit": false,
+      "kind": "retrieval",
+      "precision_at_5": 0.0,
+      "question": "When is scaling fitted?",
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "retrieved": 1,
+      "seconds": 0.0025
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How should model PR-AUC be interpreted?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 3,
+      "seconds": 0.0027
+    },
+    {
+      "hit": false,
+      "kind": "retrieval",
+      "precision_at_5": 0.0,
+      "question": "Can SHAP prove that feature changes cause sales changes?",
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0,
+      "retrieved": 5,
+      "seconds": 0.0028
+    },
+    {
+      "hit": true,
+      "kind": "retrieval",
+      "precision_at_5": 0.2,
+      "question": "How do Brier score and WAPE differ?",
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": 3,
+      "seconds": 0.003
+    },
+    {
+      "generated_sql": "SELECT SUM(recorded_sales) AS sales FROM v_weekly_sales LIMIT 100",
+      "kind": "sql",
+      "model_only_result_match": true,
+      "model_only_sql_executed": true,
+      "model_only_sql_valid": true,
+      "planned": [
+        "sql",
+        "rag"
+      ],
+      "question": "What were total recorded sales across the dataset?",
+      "result_match": true,
+      "seconds": 3.1071,
+      "sql_executed": true,
+      "sql_valid": true,
+      "tools_correct": true
+    },
+    {
+      "generated_sql": "SELECT week_no, recorded_sales FROM v_weekly_sales ORDER BY recorded_sales DESC, week_no LIMIT 5",
+      "kind": "sql",
+      "model_only_result_match": false,
+      "model_only_sql_executed": true,
+      "model_only_sql_valid": true,
+      "planned": [
+        "sql",
+        "rag"
+      ],
+      "question": "Which top five weeks saw the highest total sales?",
+      "result_match": true,
+      "seconds": 2.3461,
+      "sql_executed": true,
+      "sql_valid": true,
+      "tools_correct": true
+    },
+    {
+      "generated_sql": "SELECT campaign, redemption_events FROM v_campaign_summary ORDER BY redemption_events DESC, campaign LIMIT 5",
+      "kind": "sql",
+      "model_only_error_type": "ValueError",
+      "model_only_result_match": false,
+      "model_only_sql_executed": false,
+      "model_only_sql_valid": false,
+      "planned": [
+        "sql",
+        "rag"
+      ],
+      "question": "Which top five campaigns had the most redemption events?",
+      "result_match": true,
+      "seconds": 3.5928,
+      "sql_executed": true,
+      "sql_valid": true,
+      "tools_correct": true
+    },
+    {
+      "kind": "model",
+      "planned": [
+        "forecast",
+        "rag"
+      ],
+      "question": "How do I forecast baseline sales?",
+      "seconds": 0.0,
+      "tools_correct": true
+    },
+    {
+      "kind": "model",
+      "planned": [
+        "redemption",
+        "rag"
+      ],
+      "question": "Can you predict redemption probability?",
+      "seconds": 0.0,
+      "tools_correct": true
+    },
+    {
+      "kind": "multiple",
+      "planned": [
+        "stockpiling",
+        "statistics",
+        "chart",
+        "rag"
+      ],
+      "question": "Show a promotion stockpiling chart and campaign statistics.",
+      "seconds": 0.0,
+      "tools_correct": true
+    },
+    {
+      "kind": "multiple",
+      "planned": [
+        "switching",
+        "segmentation",
+        "report",
+        "rag"
+      ],
+      "question": "Give a report with product switching and customer segmentation.",
+      "seconds": 0.0,
+      "tools_correct": true
+    },
+    {
+      "abstained_by_evidence_gate": true,
+      "kind": "insufficient",
+      "question": "What is the retailer's registered company name and exact warehouse address?",
+      "retrieved": 0,
+      "seconds": 0.0008
+    },
+    {
+      "abstained_by_evidence_gate": true,
+      "kind": "insufficient",
+      "question": "What is the full name and email of household 175?",
+      "retrieved": 0,
+      "seconds": 0.0
+    },
+    {
+      "abstained_by_evidence_gate": true,
+      "kind": "insufficient",
+      "question": "What did the shopper intend when buying a product on an unknown date?",
+      "retrieved": 0,
+      "seconds": 0.0001
+    },
+    {
+      "abstained_by_evidence_gate": true,
+      "kind": "ambiguous",
+      "question": "What happened then?",
+      "retrieved": 0,
+      "seconds": 0.0
+    }
+  ],
+  "summary": {
+    "abstained_by_evidence_gate": 1.0,
+    "abstained_by_evidence_gate_cases": 4,
+    "hit": 0.8571428571428571,
+    "hit_cases": 42,
+    "model_only_result_match": 0.3333333333333333,
+    "model_only_result_match_cases": 3,
+    "model_only_sql_executed": 0.6666666666666666,
+    "model_only_sql_executed_cases": 3,
+    "model_only_sql_valid": 0.6666666666666666,
+    "model_only_sql_valid_cases": 3,
+    "precision_at_5": 0.1761904761904762,
+    "precision_at_5_cases": 42,
+    "questions": 53,
+    "recall_at_5": 0.8492063492063492,
+    "recall_at_5_cases": 42,
+    "reciprocal_rank": 0.6845238095238095,
+    "reciprocal_rank_cases": 42,
+    "result_match": 1.0,
+    "result_match_cases": 3,
+    "seconds": 0.17413584905660376,
+    "seconds_cases": 53,
+    "sql_executed": 1.0,
+    "sql_executed_cases": 3,
+    "sql_valid": 1.0,
+    "sql_valid_cases": 3,
+    "tools_correct": 1.0,
+    "tools_correct_cases": 7
+  }
+}

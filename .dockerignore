@@ -1,0 +1,13 @@
+.env*
+.git
+.venv
+.netlify
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+data/raw
+data/processed
+data/features
+models
+rag/embeddings

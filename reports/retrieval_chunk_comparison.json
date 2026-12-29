@@ -1,0 +1,22 @@
+{
+  "settings": [
+    {
+      "chunk_words": 110,
+      "hit_at_5": 0.8571428571428571,
+      "indexed_chunks": 88,
+      "mean_seconds": 0.003332066474415894,
+      "mrr": 0.6845238095238095,
+      "overlap_words": 24,
+      "questions": 42
+    },
+    {
+      "chunk_words": 70,
+      "hit_at_5": 0.8571428571428571,
+      "indexed_chunks": 119,
+      "mean_seconds": 0.0031092043555829498,
+      "mrr": 0.6932539682539682,
+      "overlap_words": 14,
+      "questions": 42
+    }
+  ]
+}

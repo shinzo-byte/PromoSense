@@ -1,0 +1,316 @@
+[
+  {
+    "kind": "retrieval",
+    "question": "How much retailer recorded sales does the dataset contain?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Retail sales"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How many distinct baskets were observed?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Retail sales"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How many retail households were in the extract?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Retail sales"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What is the average basket value?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Retail sales"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How long does the extract cover in relative weeks?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Retail sales"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How much revenue comes from discounted lines?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Retail sales"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How many transaction lines were recorded?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Retail sales"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How do I calculate customer paid from the coupon discount?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Discount"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Is SALES_VALUE already net of retailer discounts?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Discount"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What formula estimates regular shelf value?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Discount"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What is the correct discount sign convention?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Discount"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Why are coupon-only lines aggregated at basket level?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Discount"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How is discounted line sales share defined?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Discount"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How are recency frequency monetary value defined?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Recency"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What does RFМ recency measure?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Recency"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What is frequency in customer segmentation?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Recency"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What does the silhouette score measure?",
+    "expected_source": "knowledge_base/metric_definitions/retail_metrics.md",
+    "expected_section": "Recency"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What does household campaign assignment prove?",
+    "expected_source": "knowledge_base/campaign_reports/campaign_methods.md",
+    "expected_section": "Assignment"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Can campaign assignment establish coupon exposure?",
+    "expected_source": "knowledge_base/campaign_reports/campaign_methods.md",
+    "expected_section": "Assignment"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How can we count household-level campaign redemption?",
+    "expected_source": "knowledge_base/campaign_reports/campaign_methods.md",
+    "expected_section": "Assignment"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Can we use everyone who did not redeem as ineligible?",
+    "expected_source": "knowledge_base/campaign_reports/campaign_methods.md",
+    "expected_section": "Assignment"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What unit is bootstrapped for promotion analysis?",
+    "expected_source": "knowledge_base/campaign_reports/campaign_methods.md",
+    "expected_section": "Promotion windows"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How do the before and after promotional windows work?",
+    "expected_source": "knowledge_base/campaign_reports/campaign_methods.md",
+    "expected_section": "Promotion windows"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Why can't a statistical test alone establish causal campaign lift?",
+    "expected_source": "knowledge_base/campaign_reports/campaign_methods.md",
+    "expected_section": "Promotion windows"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How is multiplicity handled for promotion testing?",
+    "expected_source": "knowledge_base/campaign_reports/campaign_methods.md",
+    "expected_section": "Promotion windows"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Can this evidence support causal uplift modeling?",
+    "expected_source": "knowledge_base/campaign_reports/campaign_methods.md",
+    "expected_section": "Promotion windows"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How many discounted purchases met the 1.5 stockpiling threshold?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Stockpiling"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How do discounted and non-discounted stockpiling shares compare?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Stockpiling"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Why are censored repeat gaps a limitation?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Stockpiling"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Which customers' purchase events qualify for the stockpiling comparison?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Stockpiling"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What is the manufacturer switching share?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Product switching"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Why don't within-manufacturer switches prove cannibalization?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Product switching"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Can co-basket support prove a substitute product?",
+    "expected_source": "reports/business_report.md",
+    "expected_section": "Product switching"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Why are all promotion-state rows retained?",
+    "expected_source": "docs/phase_2_data_cleaning.md",
+    "expected_section": "Transformation"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How was checkout time parsed?",
+    "expected_source": "docs/phase_2_data_cleaning.md",
+    "expected_section": "Transformation"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Why do the product IDs with zero quantity remain?",
+    "expected_source": "docs/phase_2_data_cleaning.md",
+    "expected_section": "Transformation"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How was train-validation-test leakage prevented?",
+    "expected_source": "knowledge_base/model_reports/validation.md",
+    "expected_section": "Chronological"
+  },
+  {
+    "kind": "retrieval",
+    "question": "What happens to labels observed after the validation boundary?",
+    "expected_source": "knowledge_base/model_reports/validation.md",
+    "expected_section": "Chronological"
+  },
+  {
+    "kind": "retrieval",
+    "question": "When is scaling fitted?",
+    "expected_source": "knowledge_base/model_reports/validation.md",
+    "expected_section": "Chronological"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How should model PR-AUC be interpreted?",
+    "expected_source": "knowledge_base/model_reports/validation.md",
+    "expected_section": "Interpreting"
+  },
+  {
+    "kind": "retrieval",
+    "question": "Can SHAP prove that feature changes cause sales changes?",
+    "expected_source": "knowledge_base/model_reports/validation.md",
+    "expected_section": "Interpreting"
+  },
+  {
+    "kind": "retrieval",
+    "question": "How do Brier score and WAPE differ?",
+    "expected_source": "knowledge_base/model_reports/validation.md",
+    "expected_section": "Interpreting"
+  },
+  {
+    "kind": "sql",
+    "question": "What were total recorded sales across the dataset?",
+    "tool": "sql",
+    "manual_sql": "SELECT SUM(recorded_sales) AS sales FROM v_weekly_sales"
+  },
+  {
+    "kind": "sql",
+    "question": "Which top five weeks saw the highest total sales?",
+    "tool": "sql",
+    "manual_sql": "SELECT week_no, recorded_sales FROM v_weekly_sales ORDER BY recorded_sales DESC, week_no LIMIT 5"
+  },
+  {
+    "kind": "sql",
+    "question": "Which top five campaigns had the most redemption events?",
+    "tool": "sql",
+    "manual_sql": "SELECT campaign, redemption_events FROM v_campaign_summary ORDER BY redemption_events DESC, campaign LIMIT 5"
+  },
+  {
+    "kind": "model",
+    "question": "How do I forecast baseline sales?",
+    "tool": "forecast"
+  },
+  {
+    "kind": "model",
+    "question": "Can you predict redemption probability?",
+    "tool": "redemption"
+  },
+  {
+    "kind": "multiple",
+    "question": "Show a promotion stockpiling chart and campaign statistics.",
+    "tools": [
+      "stockpiling",
+      "statistics",
+      "chart"
+    ]
+  },
+  {
+    "kind": "multiple",
+    "question": "Give a report with product switching and customer segmentation.",
+    "tools": [
+      "switching",
+      "segmentation",
+      "report"
+    ]
+  },
+  {
+    "kind": "insufficient",
+    "question": "What is the retailer's registered company name and exact warehouse address?"
+  },
+  {
+    "kind": "insufficient",
+    "question": "What is the full name and email of household 175?"
+  },
+  {
+    "kind": "insufficient",
+    "question": "What did the shopper intend when buying a product on an unknown date?"
+  },
+  {
+    "kind": "ambiguous",
+    "question": "What happened then?"
+  }
+]

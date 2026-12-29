@@ -1,5 +1,53 @@
-# Docker services are intentionally not implemented in Phase 1.
-# Phase 23 will add verified MySQL, backend, frontend, and vector-store services.
-# Keeping an empty services mapping makes this a valid Compose scaffold without
-# claiming that deployment already works.
-services: {}
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
+      MYSQL_ROOT_HOST: "%"
+    command: ["--local-infile=ON"]
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "--silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+  api:
+    build:
+      context: .
+      dockerfile: deployment/Dockerfile.backend
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_RO_USER: promosense_reader
+      MYSQL_RO_PASSWORD: ${MYSQL_RO_PASSWORD:?Set MYSQL_RO_PASSWORD in .env}
+      LLM_PROVIDER: ${LLM_PROVIDER:-ollama}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:1.5b}
+      PROMOSENSE_API_KEY: ${PROMOSENSE_API_KEY:-}
+      PROMOSENSE_INDEX_DIR: /app/rag/embeddings/index
+      HF_HOME: /app/cache
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - vector_data:/app/rag/embeddings
+      - model_cache:/app/cache
+    depends_on:
+      mysql:
+        condition: service_healthy
+  ollama:
+    image: ollama/ollama:0.13.5
+    volumes:
+      - ollama_data:/root/.ollama
+  frontend:
+    build:
+      context: .
+      dockerfile: deployment/Dockerfile.frontend
+    ports: ["127.0.0.1:8080:80"]
+    depends_on: [api]
+volumes:
+  mysql_data:
+  vector_data:
+  model_cache:
+  ollama_data:

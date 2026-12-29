@@ -1,8 +1,46 @@
 # PromoSense Project Progress
 
-Last updated on 2026-12-28.
+Last updated on 2026-12-29.
 
-**Phase 1 — Project and Dataset Understanding** is implemented, verified locally, and published on GitHub. Phase 2 begins when the project owner says **“next phase.”**
+Development is authorized through Phase 24. Each phase records measured results and any external access needed for verification.
+
+| Release | Phases | Current status |
+|---|---|---|
+| V1 — Data Analyst | 1–9 and 16 | Data, SQL and analytics verified. Power BI Desktop verification awaits Windows. |
+| V2 — Data Science and ML | 10–15 | Models trained and evaluated. SHAP and simulation outputs executed. |
+| V3 — Generative AI and Full Stack | 17–24 | Local model, retrieval, MySQL and app flows verified. Hosted deployment and Docker verification remain open. |
+
+## Phases 2–24 delivery log
+
+| Phase | Evidence and status |
+|---|---|
+| 2 · Data cleaning | Eight CSV and eight Parquet exports. 5,164 exact coupon mapping repeats removed. Raw checksums unchanged. [Audit](reports/phase2_quality.json) |
+| 3 · MySQL | MySQL 8.4 loaded all eight cleaned tables, reconciled 2,595,732 fact rows and $8,057,463.08, and executed 41 queries. [SQL results](reports/sql_cases.json) |
+| 4 · EDA | Daily and weekly sales, category and store summaries, customer and basket plots, cohorts, Pareto and switching charts. Calendar dates are unavailable. [Notebook](notebooks/03_exploratory_data_analysis.ipynb) |
+| 5 · Business metrics | Implemented core sales, customer, discount and switching metrics. Python/MySQL revenue reconciled. Power BI cross-validation awaits Desktop. [Metric contract](docs/methodology.md) |
+| 6 · Segmentation | Compared K-means, hierarchical clustering, and DBSCAN. Reproduced all 2,500 selected segment assignments in the serialized model. [Profiles](reports/segmentation_profiles.csv) |
+| 7 · Promotion statistics | Executed before/during/after windows, paired tests, bootstrap intervals, and FDR adjustment. The observed comparison has no verified causal control design. [Results](reports/promotion_windows.csv) |
+| 8 · Stockpiling | Executed within-household history comparisons and threshold sensitivity. Completed follow-ups define the evaluation sample. [Results](reports/stockpiling_sensitivity.csv) |
+| 9 · Cannibalization | Ran product switching, manufacturer and portfolio screening, cross-price regressions, Apriori and FP-Growth. Portfolio loss remains observational. [Candidates](reports/portfolio_pair_screen.csv) |
+| 10 · Features | Built point-in-time training sets with prior-only features and purged label boundaries. [Code](src/feature_engineering.py) |
+| 11 · Models | Trained coupon-campaign redemption, sales baseline, switching and next-purchase models. Checked native XGBoost, LightGBM and CatBoost. Uplift needs verifiable treatment and controls. [Report](reports/model_evaluation.json) |
+| 12 · Evaluation | Published held-out classification, regression and segmentation metrics, threshold and calibration results, and expanding-window checks for redemption and sales. [Comparison](reports/model_comparison.md) |
+| 13 · Deep learning | Trained ANN, LSTM, GRU, co-basket embeddings and next-category GRU. Compared held-out category recommendations with popularity. [Results](reports/deep_learning_evaluation.json) |
+| 14 · SHAP | Executed global, dependence, and individual explanations for the redemption forest. [SHAP results](reports/shap_summary.json) |
+| 15 · Optimization | Executed a labeled illustrative scenario grid. Real margin, cost, and campaign expense remain external inputs. [Simulation](reports/discount_simulation_example.json) |
+| 16 · Power BI | Delivered model guidance, eight page layouts, DAX, Power Query, and theme. PBIX authoring and Desktop interaction checks require Windows. [Build resources](powerbi/dashboard_guide.md) |
+| 17 · RAG | Ran pinned MiniLM and FAISS over approved reports, Markdown and metric definitions. [Retrieval code](rag/index.py) |
+| 18 · LLM and SQL | Ran Ollama structured generation and read-only MySQL endpoints. Gemini configuration is provided. Template-assisted results and model-only performance are distinguished. [Evaluation](reports/assistant_evaluation.json) |
+| 19 · Agent | Ran bounded LangGraph routing and multi-tool evidence on local business questions. [Graph](backend/agents/assistant.py) |
+| 20 · API | Verified health, reports, inference, cited retrieval, abstention, and natural-language SQL through the local API. [Backend](backend/main.py) |
+| 21 · React | Built production bundle and checked the local React proxy against real API results. Remote rendered QA awaits a reachable preview. [Frontend](frontend/src/main.jsx) |
+| 22 · AI evaluation | Ran 53 labeled cases across retrieval, grounded abstention, routing, and SQL. Only three gold SQL cases were used. [Results](reports/assistant_evaluation.json) |
+| 23 · Publication and deployment | GitHub repository, CI workflow, Dockerfiles, Compose and Netlify static configuration. Container and hosted verification remain open. [Deployment](deployment/deployment_guide.md) |
+| 24 · Business report and interviews | Delivered executive evidence and recommendations, interview narratives, role summaries, and verified résumé bullets. [Interview notes](docs/interview_preparation.md) |
+
+## Phase 1 — Project and dataset understanding
+
+Phase 1 is implemented, verified locally, and published on GitHub.
 
 ## Executive status
 
@@ -292,6 +330,4 @@ The clean local export passed 10 tests and the artifact validator without the ra
 
 ## Next phase
 
-Phase 2 will investigate missingness, whitespace/sentinel codes, exact and key duplicates, types, dates/times, negative quantities and sales, discount semantics, referential integrity, outliers, and memory optimization. It will preserve raw files and write cleaned CSV/Parquet outputs with before-and-after reports.
-
-**Phase 2 has not started.**
+Phase 2 investigates missingness, whitespace and sentinel codes, exact and key duplicates, types, relative days and checkout times, transaction signs, recorded discounts, referential coverage, outliers, and memory optimization.

@@ -1,4 +1,4 @@
-name: Phase 1 validation
+name: PromoSense verification
 
 on:
   push:
@@ -43,3 +43,37 @@ jobs:
 
       - name: Validate committed Phase 1 artifacts
         run: python scripts/validate_phase1.py --allow-missing-data
+
+  application:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install offline test environment
+        run: |
+          python -m pip install -r requirements-dev.txt -r requirements-db.txt
+          python -m pip install fastapi==0.115.12 sqlglot==27.29.0 httpx==0.28.1 scikit-learn==1.6.1 scipy==1.15.3 statsmodels==0.14.4
+      - name: Test analytics, SQL safeguards, and API contracts
+        run: python -m pytest -q
+      - name: Verify executed notebooks and publication boundaries
+        run: python scripts/validate_release.py
+  frontend:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+      - name: Build production dashboard
+        working-directory: frontend
+        run: |
+          npm install --global pnpm@11.25.0
+          pnpm install --frozen-lockfile
+          pnpm run build

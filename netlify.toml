@@ -1,0 +1,13 @@
+[build]
+base = "frontend"
+command = "python3 ../scripts/export_public_dashboard.py && pnpm run build"
+publish = "dist"
+
+[build.environment]
+NODE_VERSION = "24"
+VITE_STATIC_REPORTS = "1"
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200

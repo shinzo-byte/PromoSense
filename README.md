@@ -15,7 +15,42 @@ PromoSense is an end-to-end retail intelligence project for learning and demonst
 2. Did customers buy early and then delay their next purchase?
 3. Did one product grow by taking demand from another product?
 
-The project is built in verified phases. This repository currently contains the completed **Phase 1 data foundation**. It does not present later-phase models, dashboards, or business impact as completed.
+The repository contains the data pipeline, MySQL warehouse, measured analytics, trained-model workflows, Power BI construction resources, and a locally verified React and FastAPI application. The progress log records which deliverables were verified and which require an external environment.
+
+## Start here
+
+- [Run the full project locally](deployment/deployment_guide.md)
+- [Executive findings](reports/business_report.md) and [recommendations](reports/recommendations.md)
+- [Methods, KPI definitions and limitations](docs/methodology.md)
+- [Model comparison](reports/model_comparison.md) and [53-case assistant evaluation](reports/assistant_evaluation.json)
+- [Power BI build resources](powerbi/dashboard_guide.md)
+- [Interview and résumé preparation](docs/interview_preparation.md)
+
+The measured data pipeline retained **2,595,732** transaction lines and reconciled **$8,057,463.08** between Python and MySQL. The [SQL question bank](reports/sql_cases.json) contains 41 executed business queries. The [model report](reports/model_comparison.md) includes held-out benchmarks and gives the conditions behind each number.
+
+![Recorded sales and discounted line sales by week](reports/figures/weekly_sales.png)
+
+## Executed notebooks
+
+| Topic | GitHub | Interactive runtime |
+|---|---|---|
+| dataset understanding | [Notebook](notebooks/01_dataset_understanding.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/01_dataset_understanding.ipynb) |
+| data cleaning | [Notebook](notebooks/02_data_cleaning.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/02_data_cleaning.ipynb) |
+| exploratory data analysis | [Notebook](notebooks/03_exploratory_data_analysis.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/03_exploratory_data_analysis.ipynb) |
+| customer segmentation | [Notebook](notebooks/04_customer_segmentation.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/04_customer_segmentation.ipynb) |
+| promotion effectiveness | [Notebook](notebooks/05_promotion_effectiveness.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/05_promotion_effectiveness.ipynb) |
+| stockpiling analysis | [Notebook](notebooks/06_stockpiling_analysis.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/06_stockpiling_analysis.ipynb) |
+| product cannibalization | [Notebook](notebooks/07_product_cannibalization.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/07_product_cannibalization.ipynb) |
+| feature engineering | [Notebook](notebooks/08_feature_engineering.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/08_feature_engineering.ipynb) |
+| machine learning | [Notebook](notebooks/09_machine_learning.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/09_machine_learning.ipynb) |
+| deep learning | [Notebook](notebooks/10_deep_learning.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/10_deep_learning.ipynb) |
+| model explainability | [Notebook](notebooks/11_model_explainability.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/11_model_explainability.ipynb) |
+| marketing optimization | [Notebook](notebooks/12_marketing_optimization.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/12_marketing_optimization.ipynb) |
+| rag implementation | [Notebook](notebooks/13_rag_implementation.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/13_rag_implementation.ipynb) |
+| llm integration | [Notebook](notebooks/14_llm_integration.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/14_llm_integration.ipynb) |
+| business recommendations | [Notebook](notebooks/15_business_recommendations.ipynb) | [Open in Colab](https://colab.research.google.com/github/shinzo-byte/PromoSense/blob/main/notebooks/15_business_recommendations.ipynb) |
+
+Clone the repository in Colab before running a notebook. The published outputs use aggregate evidence. Download source data within your own runtime when you need to rerun cleaning or training.
 
 ## Why the business problem is difficult
 
@@ -117,7 +152,7 @@ Raw `coupon` and `causal_data` candidate keys are not unique. The diagram is log
 | pytest | Fast, offline checks for loaders, CLI behavior, archive safety, and artifacts |
 | Git/GitHub Actions | Version history and automated Phase 1 validation |
 
-MySQL, Power BI, machine learning, deep learning, RAG, FastAPI, React, and deployment are later-phase deliverables and are not marked complete.
+See the full-project links at the top for the MySQL, analytics, modeling, retrieval and application stages.
 
 ## Repository structure
 
@@ -128,19 +163,19 @@ PromoSense/
 ├── configs/                 # Project, model, and simulation configuration
 ├── data/                    # Raw/processed/features/sample zones
 ├── docs/                    # Business, schema, dictionary, assumptions, learning
-├── notebooks/               # Executed Phase 1 notebook; later notebooks pending
+├── notebooks/               # Fifteen executed teaching notebooks
 ├── reports/                 # Measured CSV/JSON reports and figures
 ├── scripts/                 # Download, profile, notebook generation, validation
 ├── src/                     # Reusable loading and profiling logic
 ├── tests/                   # Offline unit and artifact tests
-├── sql/                     # Phase 3 placeholder
-├── powerbi/                 # Phase 16 placeholder
+├── sql/                     # MySQL schemas, queries, views and indexes
+├── powerbi/                 # DAX, Power Query, semantic model and layouts
 ├── models/                  # Later-phase model artifacts, ignored by default
-├── rag/                     # Phase 17 placeholder
-├── backend/                 # Phase 20 placeholder
-├── frontend/                # Phase 21 placeholder
-├── evaluation/              # Later evaluation suites
-├── deployment/              # Later Docker/deployment resources
+├── rag/                     # MiniLM and FAISS evidence retrieval
+├── backend/                 # FastAPI, read-only SQL and LangGraph agent
+├── frontend/                # React analytics console
+├── evaluation/              # Labeled evaluation cases
+├── deployment/              # Containers and deployment guide
 └── .github/workflows/       # Automated tests
 ```
 
@@ -234,11 +269,11 @@ Use a Colab runtime with Python 3.12 if the default runtime is outside the suppo
 
 | Release | Scope | Status |
 |---|---|---|
-| V1 — Data Analyst | ingestion, cleaning, MySQL, SQL, EDA, statistics, segmentation, promotion, stockpiling, cannibalization, Power BI | Phase 1 complete; remaining V1 phases pending |
-| V2 — Data Science and ML | features, ML, deep learning, SHAP, evaluation, optimization, prediction services | Pending |
-| V3 — Generative AI and Full Stack | RAG, LLM, text-to-SQL, agent, FastAPI, React, Docker, deployment | Pending |
+| V1 — Data Analyst | ingestion, cleaning, MySQL, SQL, EDA, statistics, segmentation, promotion, stockpiling, cannibalization, Power BI | Data and SQL verified. Power BI model resources are ready for desktop validation. |
+| V2 — Data Science and ML | features, ML, deep learning, SHAP, evaluation, optimization, prediction services | Training, held-out metrics, simulation and local inference verified |
+| V3 — Generative AI and Full Stack | RAG, LLM, text-to-SQL, agent, FastAPI, React, Docker, deployment | Local stack and evaluation verified. Hosted full-stack deployment requires external hosting access. |
 
-Work proceeds one verified phase at a time. Phase 2 does not start until the project owner says **“next phase.”**
+Published release status and remaining verification are recorded in [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md).
 
 ## Limitations
 
