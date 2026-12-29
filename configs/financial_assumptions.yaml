@@ -2,7 +2,7 @@
 # Null values are deliberate: the source dataset must not be presented as if it
 # contains product cost, margin, or campaign-expense data that has not been
 # verified. Future simulations must replace these values and cite their source.
-status: planned
+status: simulation_only
 target_phase: 15
 currency: null
 
@@ -17,3 +17,13 @@ required_documentation:
   label_outputs_as_simulations: true
   show_assumptions_to_user: true
   run_sensitivity_analysis: true
+
+# Teaching scenario. These inputs are illustrative and have no historical cost meaning.
+simulation_example:
+  expected_units_without_promo: 1000
+  regular_price: 4.99
+  unit_cost: 2.2
+  elasticity: -1.6
+  campaign_cost: 100
+  budget: 1200
+  max_supported_discount: 0.20

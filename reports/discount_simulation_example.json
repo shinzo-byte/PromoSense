@@ -1,0 +1,111 @@
+{
+  "assumptions": {
+    "budget": 1200,
+    "campaign_cost": 100,
+    "elasticity": -1.6,
+    "expected_units_without_promo": 1000,
+    "max_supported_discount": 0.2,
+    "regular_price": 4.99,
+    "unit_cost": 2.2
+  },
+  "best_under_assumptions": {
+    "break_even_units": 1000.0,
+    "discount": 0,
+    "expected_units": 1000.0,
+    "incremental_profit": 0.0,
+    "profit": 2790.0,
+    "promo_investment": 0.0,
+    "revenue": 4990.0,
+    "roi": null,
+    "within_budget": true,
+    "within_supported_range": true
+  },
+  "historical_roi": null,
+  "scenarios": [
+    {
+      "break_even_units": 1000.0,
+      "discount": 0,
+      "expected_units": 1000.0,
+      "incremental_profit": 0.0,
+      "profit": 2790.0,
+      "promo_investment": 0.0,
+      "revenue": 4990.0,
+      "roi": null,
+      "within_budget": true,
+      "within_supported_range": true
+    },
+    {
+      "break_even_units": 1137.571344223578,
+      "discount": 0.05,
+      "expected_units": 1085.5310030650746,
+      "incremental_profit": -132.208486713178,
+      "profit": 2657.791513286822,
+      "promo_investment": 370.8399852647364,
+      "revenue": 5145.959720029986,
+      "roi": -0.35651087252308183,
+      "within_budget": true,
+      "within_supported_range": true
+    },
+    {
+      "break_even_units": 1261.4578786556087,
+      "discount": 0.1,
+      "expected_units": 1183.6191549557811,
+      "incremental_profit": -178.32851599630476,
+      "profit": 2611.6714840036952,
+      "promo_investment": 690.6259583229344,
+      "revenue": 5315.633624906413,
+      "roi": -0.25821287753119604,
+      "within_budget": true,
+      "within_supported_range": true
+    },
+    {
+      "break_even_units": 1415.6257653686014,
+      "discount": 0.15,
+      "expected_units": 1296.969367636928,
+      "incremental_profit": -242.23703596921132,
+      "profit": 2547.7629640307887,
+      "promo_investment": 1070.7815716762404,
+      "revenue": 5501.0955728320305,
+      "roi": -0.2262245096261833,
+      "within_budget": true,
+      "within_supported_range": true
+    },
+    {
+      "break_even_units": 1612.723214285714,
+      "discount": 0.2,
+      "expected_units": 1429.0782872728946,
+      "incremental_profit": -329.0917092069726,
+      "profit": 2460.9082907930274,
+      "promo_investment": 1526.2201306983486,
+      "revenue": 5704.880522793396,
+      "roi": -0.21562532336432422,
+      "within_budget": false,
+      "within_supported_range": true
+    },
+    {
+      "break_even_units": 1873.581847649919,
+      "discount": 0.25,
+      "expected_units": 1584.535518192003,
+      "incremental_profit": -445.8539631888352,
+      "profit": 2344.146036811165,
+      "promo_investment": 2076.708058944524,
+      "revenue": 5930.124176833572,
+      "roi": -0.21469265324440362,
+      "within_budget": false,
+      "within_supported_range": false
+    },
+    {
+      "break_even_units": 2235.1121423047184,
+      "discount": 0.3,
+      "expected_units": 1769.469723226783,
+      "incremental_profit": -602.0756478677704,
+      "profit": 2187.9243521322296,
+      "promo_investment": 2748.8961756704944,
+      "revenue": 6180.757743231153,
+      "roi": -0.21902451361987715,
+      "within_budget": false,
+      "within_supported_range": false
+    }
+  ],
+  "simulation": true
+}

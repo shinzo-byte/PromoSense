@@ -1,0 +1,71 @@
+{
+  "example_base_probability": 0.5013371001783571,
+  "example_contributions": {
+    "average_basket_size": 0.01282996691164554,
+    "avg_quantity": -0.007078445368216682,
+    "campaign_duration": -0.0952548434759863,
+    "category_diversity": 0.009503100528913276,
+    "coupon_line_share": -0.17523975944605263,
+    "discount_dependency": -0.01520337885767659,
+    "frequency": -0.001116823175271693,
+    "mapped_coupons": -0.07775049939232842,
+    "monetary": 0.010329099471991173,
+    "product_loyalty": -0.020818929533094842,
+    "purchase_interval": -0.013153723514275094,
+    "recency": -0.0026544792864358537
+  },
+  "example_probability": 0.12572838504156897,
+  "model": "random_forest",
+  "ranking": [
+    {
+      "feature": "coupon_line_share",
+      "mean_absolute_contribution": 0.15845298903186744
+    },
+    {
+      "feature": "campaign_duration",
+      "mean_absolute_contribution": 0.042106153644636615
+    },
+    {
+      "feature": "monetary",
+      "mean_absolute_contribution": 0.032343198517895674
+    },
+    {
+      "feature": "mapped_coupons",
+      "mean_absolute_contribution": 0.030572970767005003
+    },
+    {
+      "feature": "average_basket_size",
+      "mean_absolute_contribution": 0.02829390160476863
+    },
+    {
+      "feature": "discount_dependency",
+      "mean_absolute_contribution": 0.023315603008898903
+    },
+    {
+      "feature": "product_loyalty",
+      "mean_absolute_contribution": 0.016708611903583123
+    },
+    {
+      "feature": "purchase_interval",
+      "mean_absolute_contribution": 0.014682307646679736
+    },
+    {
+      "feature": "avg_quantity",
+      "mean_absolute_contribution": 0.014596348857245532
+    },
+    {
+      "feature": "recency",
+      "mean_absolute_contribution": 0.013934269647652698
+    },
+    {
+      "feature": "category_diversity",
+      "mean_absolute_contribution": 0.013287286199906491
+    },
+    {
+      "feature": "frequency",
+      "mean_absolute_contribution": 0.009712662834791417
+    }
+  ],
+  "rows": 256,
+  "task": "redemption"
+}
